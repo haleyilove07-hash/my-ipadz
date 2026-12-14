@@ -24,7 +24,48 @@ Both handle the DFU, pwned DFU and kDFU steps. Legacy iOS Kit also has an "Enter
 
 ## Step 3 - jailbreak 10.3.3
 
-The known jailbreaks for 10.3.3 are semi-untethered. As far as I know, a true untethered jailbreak does not exist for this iPad. Check the device list of the tool first.
+See the next section.
+
+## Semi-untethered on 10.3.3: no erase, no computer at boot
+
+This iPad (A7) can use one of these on 10.3.3:
+
+| Tool | iOS range | Devices |
+| --- | --- | --- |
+| doubleH3lix | 10.0 to 10.3.3 | A7 to A9(X) |
+| MeridianFix (LukeZGD fork of Meridian) | 10.0 to 10.3.3 | A7 to A10(X) |
+
+- doubleH3lix: https://doubleh3lix.tihmstar.net
+- MeridianFix: https://github.com/LukeZGD/MeridianFix
+
+Semi-untethered means this: the jailbreak stops after a reboot, but you turn it on again from an app on the iPad. No computer is needed at boot.
+
+### Install once, from the computer
+
+1. Download the IPA and pick the iPad Air 1 build (iPad4,1 for Wi-Fi, iPad4,2 for cellular).
+2. Sideload it. Use Legacy iOS Kit -> Sideload IPA, or PlumeImpactor.
+3. On the iPad: Settings -> General -> Profiles & Device Management. Trust your Apple ID.
+4. Open the app. Tap the jailbreak button. Wait for the reboot. Cydia shows up on the home screen.
+
+### After each reboot
+
+1. Open the same app. It is still on the iPad.
+2. Tap the jailbreak button again. No computer, no cable.
+
+The first run of the app can take a few tries. If Cydia does not show up, open the app and tap the button again.
+
+### Keep it safe
+
+- Do not use Erase All Content and Settings. These jailbreaks do not need it.
+- Do not let the iPad update to a newer iOS.
+- Make a backup before you start.
+- Do not add tweaks from unknown repos. They are the usual cause of a broken system.
+
+### The 7-day limit
+
+A free Apple ID signs an app for 7 days only. When the jailbreak app stops opening, sideload it again from the computer. This is not needed at each boot, only when the sign runs out.
+
+A paid Apple Developer account signs for 1 year.
 
 ## kDFU on this iPad
 
