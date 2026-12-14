@@ -2,36 +2,36 @@
 
 ## The iPad
 
+- Model: iPad Air 1 (A7 chip).
 - Current iOS: 12.5.8
 - Target iOS: 10.3.3
-- Goal: untethered jailbreak
-- Model: not known yet. iOS 12.5.8 runs only on A7 and A8 iPads (iPad Air 1, iPad mini 2, iPad mini 3, and the A8 models iPad Air 2 and iPad mini 4).
+- Can go to 10.3.3 with no saved blobs.
 
-## Step 1 - find the model
+## Step 1 - jailbreak 12.5.8
 
-Settings > General > About > Model. Then read the A number on the back of the iPad (for example A1474).
+unc0ver 8.1.0 adds iOS 12.5.6 to 12.5.8. It is semi-untethered, so the iPad needs the app again after each reboot. Source: https://unc0ver.dev
 
-## Step 2 - get to iOS 10.3.3
+The jailbreak gives the iPad code execution. kDFU needs this to start.
 
-**A7 iPads** (iPad Air 1, iPad mini 2 except iPad4,6) can restore to the signed OTA iOS 10.3.3 without saved blobs:
+## Step 2 - go to iOS 10.3.3
+
+Use one of these on the computer:
 
 - LeetDown: https://github.com/rA9stuff/LeetDown
 - Legacy iOS Kit: https://github.com/LukeZGD/Legacy-iOS-Kit (also saves SHSH blobs)
 
-All iPad mini 3 models are not supported by this method.
+Both handle the DFU, pwned DFU and kDFU steps. Legacy iOS Kit also has an "Enter kDFU Mode" option.
 
-**A8 iPads** (iPad Air 2, iPad mini 4) cannot use this method. They need saved SHSH blobs and futurerestore or surrealra1n.
+## Step 3 - jailbreak 10.3.3
 
-## Step 3 - jailbreak
+The known jailbreaks for 10.3.3 are semi-untethered. As far as I know, a true untethered jailbreak does not exist for this iPad. Check the device list of the tool first.
 
-- On 12.5.8: unc0ver 8.1.0. Source: https://unc0ver.dev . It is a semi-untethered jailbreak, so the iPad needs the app again after each reboot.
-- On 10.3.3: the known jailbreaks are semi-untethered too. As far as I know, a true untethered jailbreak does not exist for this iPad. Check the device list of the tool before you use it.
+## kDFU on this iPad
 
-## kDFU
-
-kDFU mode is a pwned DFU mode for 32-bit iPads (A5, A6). This iPad is 64-bit. It uses checkm8 tools instead (checkra1n on iOS 12 and newer, LeetDown for the 10.3.3 restore).
-
-The `kdfu/` folder stays for the 32-bit work.
+- kDFU is started from software. The iPad needs a jailbreak, SSH or a ramdisk first.
+- The tool loads the iBSS image for the iPad Air 1 and the iOS version, then jumps to DFU.
+- The screen stays black. The computer sees the iPad in DFU mode.
+- The button combo also works on an iPad Air 1: hold Power and Home, let go of Power, keep Home.
 
 ## Local files
 

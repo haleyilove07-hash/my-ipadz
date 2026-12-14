@@ -1,6 +1,8 @@
 # my-ipadz
 
-Tools and notes for my iPads. I use them to downgrade an iPad and to jailbreak it.
+Tools and notes for my iPad Air 1 (A7 chip).
+
+Goal: take the iPad from iOS 12.5.8 down to iOS 10.3.3, then jailbreak it.
 
 ## What is here
 
@@ -12,25 +14,26 @@ Tools and notes for my iPads. I use them to downgrade an iPad and to jailbreak i
 
 ## How to use it
 
-1. Get the files:
+kDFU starts from software, not from a button. So the iPad needs code running first.
+
+1. Get the iPad jailbroken. Put the tool files in `kdfu/`.
 
    ```
    git clone https://github.com/haleyilove07-hash/my-ipadz.git
    cd my-ipadz
+   mkdir -p kdfu
+   cp -R <your kdfu files>/* kdfu/
    ```
 
-2. Read `notes/setup.md`. Pick the steps for your iPad model.
+2. Give the tool the iBSS image that matches the iPad Air 1 and its iOS version.
 3. Connect the iPad to the computer with a data cable.
-4. Put the iPad in the mode the tool needs: DFU, kDFU or pwned DFU.
-5. Run the tool. Wait for it to finish. Do not pull the cable.
-6. Keep iTunes and Finder closed. They must not start an update.
+4. Start the tool. It loads iBSS and jumps to DFU. The iPad screen stays black. The computer then finds the iPad in DFU mode.
+5. Do the restore or flash. Keep iTunes and Finder closed. They must not start an update. Do not pull the cable.
 
-Keep a backup first. A downgrade erases the iPad.
+If the tool cannot run, use the hardware buttons: hold Power and Home, let go of Power, keep Home held. The iPad Air 1 can enter DFU this way.
 
-## About kDFU
+Keep a backup first. A restore erases the iPad.
 
-kDFU is a pwned DFU mode for 32-bit iPads (A5 and A6 chips). A 64-bit iPad (A7 or A8 chip) does not use it. A 64-bit iPad uses checkm8 tools.
+## Note
 
-## Status
-
-The tool files are not in the repo yet. Copy them to `kdfu/` first. Run `git status` to check what you added.
+The kDFU option in Legacy iOS Kit (https://github.com/LukeZGD/Legacy-iOS-Kit) also puts the iPad in kDFU. Use it if my tool does not start.
