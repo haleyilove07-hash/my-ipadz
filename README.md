@@ -1,24 +1,25 @@
 # my-ipadz
 
-Home for my kdfu tool.
+Home for my iPad tools.
 
-kdfu puts a supported 32-bit iPad into kDFU mode (pwned DFU). You use this mode before a downgrade or a restore with a custom IPSW.
+## Goal
 
-## Status
+One iPad on iOS 12.5.8 goes down to iOS 10.3.3. Then I jailbreak it.
 
-The tool files are not here yet. They are in my local project and go in the `kdfu/` folder.
+## What to use
 
-## Layout
+- **On 12.5.8:** unc0ver 8.1.0. It adds iOS 12.5.6 to 12.5.8.
+- **To reach 10.3.3:** LeetDown or Legacy iOS Kit. This works on A7 iPads and needs no saved SHSH blobs.
+- **kDFU mode is for 32-bit iPads only (A5, A6).** iOS 12.5.8 runs on 64-bit A7 and A8 iPads, so kDFU does not apply to this iPad.
+
+## Files
 
 ```
-kdfu/       tool files
-README.md   this file
+kdfu/            tool files from my local project (not added yet)
+notes/setup.md   the plan and the links
+README.md        this file
 ```
 
-## Use
+## First step
 
-1. Put the iPad in kDFU mode.
-2. Connect the iPad to the computer.
-3. Do not let iTunes or Finder update the iPad.
-
-The exact steps depend on the tool version. See `kdfu/` when the files are added.
+Find the iPad model: Settings > General > About > Model. Open an issue with that model number. The steps change with the model.
