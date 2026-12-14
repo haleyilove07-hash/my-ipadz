@@ -1,25 +1,36 @@
 # my-ipadz
 
-Home for my iPad tools.
+Tools and notes for my iPads. I use them to downgrade an iPad and to jailbreak it.
 
-## Goal
+## What is here
 
-One iPad on iOS 12.5.8 goes down to iOS 10.3.3. Then I jailbreak it.
+| Path | What it is |
+| --- | --- |
+| `kdfu/` | My kdfu tool. The files are not in the repo yet. |
+| `notes/setup.md` | The steps, the links and the open questions. |
+| `README.md` | This file. |
 
-## What to use
+## How to use it
 
-- **On 12.5.8:** unc0ver 8.1.0. It adds iOS 12.5.6 to 12.5.8.
-- **To reach 10.3.3:** LeetDown or Legacy iOS Kit. This works on A7 iPads and needs no saved SHSH blobs.
-- **kDFU mode is for 32-bit iPads only (A5, A6).** iOS 12.5.8 runs on 64-bit A7 and A8 iPads, so kDFU does not apply to this iPad.
+1. Get the files:
 
-## Files
+   ```
+   git clone https://github.com/haleyilove07-hash/my-ipadz.git
+   cd my-ipadz
+   ```
 
-```
-kdfu/            tool files from my local project (not added yet)
-notes/setup.md   the plan and the links
-README.md        this file
-```
+2. Read `notes/setup.md`. Pick the steps for your iPad model.
+3. Connect the iPad to the computer with a data cable.
+4. Put the iPad in the mode the tool needs: DFU, kDFU or pwned DFU.
+5. Run the tool. Wait for it to finish. Do not pull the cable.
+6. Keep iTunes and Finder closed. They must not start an update.
 
-## First step
+Keep a backup first. A downgrade erases the iPad.
 
-Find the iPad model: Settings > General > About > Model. Open an issue with that model number. The steps change with the model.
+## About kDFU
+
+kDFU is a pwned DFU mode for 32-bit iPads (A5 and A6 chips). A 64-bit iPad (A7 or A8 chip) does not use it. A 64-bit iPad uses checkm8 tools.
+
+## Status
+
+The tool files are not in the repo yet. Copy them to `kdfu/` first. Run `git status` to check what you added.
