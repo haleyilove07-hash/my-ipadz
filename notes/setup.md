@@ -33,6 +33,24 @@ The known jailbreaks for 10.3.3 are semi-untethered. As far as I know, a true un
 - The screen stays black. The computer sees the iPad in DFU mode.
 - The button combo also works on an iPad Air 1: hold Power and Home, let go of Power, keep Home.
 
+## Next steps
+
+To do when the computer is on, with Freebuff Desktop open:
+
+1. Send the message again to Freebuff.
+2. Freebuff reads the kdfu folder on the WD drive.
+3. Freebuff adds those files to `kdfu/` in this repo.
+4. Freebuff puts the real start command in the README.
+
+Freebuff needs two things for this: the mount point of the drive and the folder name. On CachyOS an outside drive is usually at `/run/media/<user>/<label>`.
+
+To find it on the computer:
+
+```
+lsblk -f
+ls /run/media/$USER
+```
+
 ## Local files
 
 The tool files and the notes on my USB drive are not in this repo yet. Run this on the computer:
